@@ -42,7 +42,7 @@ const Header = () => {
               to="/blogs" 
               className="text-gray-700 hover:text-purple-600 font-medium transition-colors duration-200"
             >
-              Blogs
+              Blog
             </Link>
             <Link 
               to="/contact" 
